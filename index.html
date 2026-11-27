@@ -2,28 +2,54 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Página de Descargas del Software Presu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descargas - Software PRESU (Gendearq)</title>
     <style>
-        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
-        .boton { background-color: #007BFF; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; display: inline-block; margin: 10px; font-size: 16px; }
-        .boton:hover { background-color: #0056b3; }
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 50px auto;
+            max-width: 600px;
+            padding: 0 20px;
+            color: #333;
+        }
+        h1 { color: #1a1a1a; margin-bottom: 10px; }
+        p { color: #555; margin-bottom: 30px; }
+        .boton-carpeta {
+            background-color: #007BFF;
+            color: white;
+            padding: 16px 32px;
+            text-decoration: none;
+            border-radius: 6px;
+            display: inline-block;
+            font-size: 18px;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        .boton-carpeta:hover { background-color: #0056b3; }
+        .nota {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #666;
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #e0e0e0;
+        }
     </style>
 </head>
 <body>
-    <h1>Mis Descargas</h1>
-    <p>Haz clic en los botones para descargar tus archivos:</p>
+    <h1>Descargas - Software PRESU</h1>
+    <p>Haz clic en el siguiente botón para acceder a la carpeta compartida con el instalador, las instrucciones y el video tutorial:</p>
     
-    <!-- Primer archivo -->
-    <a href="https://drive.usercontent.google.com/download?id=112-w3Va8KMkqpSjnVadmC1LSRFuRb61U" class="boton">Descargar instrucciones de instalación</a>
-    
-    <br>
+    <!-- Reemplaza TU_ID_DE_CARPETA_AQUI por el ID real de tu carpeta -->
+    <a href="https://drive.usercontent.google.com/download?id=1XFi61UWoNEOBJ_e0TT4BzfMCWTjM0GKb" class="boton-carpeta" target="_blank">
+        📁 Abrir Carpeta de Descargas
+    </a>
 
-    <!-- Segundo archivo -->
-    <a href="https://drive.usercontent.google.com/download?id=1vH1N_aXw-Lh6nhy4myhBce3fbFeqeNxI" class="boton">Descargar el instalador del software PRESU</a>
-
-    <br>
-
-    <!-- Tercer archivo -->
-    <a href="https://drive.usercontent.google.com/download?id=1mvszTHiL8W4pi_7bxeA-OTO4AjBg80T6" class="boton">Descargar el video tutorial</a>
+    <div class="nota">
+        <strong>Instrucciones:</strong> Descarga los archivos en tu carpeta de <strong>Descargas</strong> predeterminada antes de ejecutar <code>APPLOAD</code> en AutoCAD.<br>
+        Consultas y activación: <a href="mailto:gendearq@yahoo.com">gendearq@yahoo.com</a>
+    </div>
 </body>
 </html>
